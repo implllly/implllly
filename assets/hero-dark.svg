@@ -1,0 +1,207 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1440" height="440" viewBox="0 0 1440 440" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">Guo Yunhan — VLA &amp; Embodied AI</title>
+  <desc id="desc">An animated banner in which vision tokens flow through a vision-language-action model into a robot arm.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1440" y2="440" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#05070E"/>
+      <stop offset=".55" stop-color="#0B1220"/>
+      <stop offset="1" stop-color="#0E1728"/>
+    </linearGradient>
+    <radialGradient id="glowC" cx="0" cy="0" r="1" gradientTransform="translate(250 70) rotate(58) scale(520 420)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#67E8F9" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#67E8F9" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowV" cx="0" cy="0" r="1" gradientTransform="translate(1290 430) rotate(-125) scale(500 430)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#A78BFA" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#A78BFA" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="nameGrad" x1="96" y1="118" x2="520" y2="154" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#8BE9F7"/>
+    </linearGradient>
+    <linearGradient id="topLine" x1="0" y1="0" x2="1440" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#67E8F9" stop-opacity="0"/>
+      <stop offset=".22" stop-color="#67E8F9" stop-opacity=".75"/>
+      <stop offset=".62" stop-color="#A78BFA" stop-opacity=".75"/>
+      <stop offset="1" stop-color="#A78BFA" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="armGrad" x1="1180" y1="232" x2="1250" y2="176" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#67E8F9"/>
+      <stop offset="1" stop-color="#A78BFA"/>
+    </linearGradient>
+    <linearGradient id="connector" x1="975" y1="190" x2="1017" y2="190" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#67E8F9" stop-opacity=".15"/>
+      <stop offset="1" stop-color="#67E8F9" stop-opacity=".65"/>
+    </linearGradient>
+    <linearGradient id="scan" x1="0" y1="0" x2="0" y2="60" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#67E8F9" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#67E8F9" stop-opacity=".09"/>
+      <stop offset="1" stop-color="#A78BFA" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="vignette" cx="0" cy="0" r="1" gradientTransform="translate(720 210) rotate(90) scale(780 440)" gradientUnits="userSpaceOnUse">
+      <stop offset=".38" stop-color="#05070E" stop-opacity="0"/>
+      <stop offset="1" stop-color="#05070E" stop-opacity=".82"/>
+    </radialGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" stroke="#94A3B8" stroke-opacity=".075" stroke-width="1"/>
+    </pattern>
+    <clipPath id="panelClip">
+      <rect x="852" y="72" width="492" height="300" rx="22"/>
+    </clipPath>
+    <clipPath id="cardClip">
+      <rect x=".5" y=".5" width="1439" height="439" rx="22"/>
+    </clipPath>
+    <filter id="dotGlow" x="-300%" y="-300%" width="700%" height="700%">
+      <feGaussianBlur stdDeviation="3.2" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+  <rect width="1440" height="440" fill="url(#bg)"/>
+  <rect width="1440" height="440" fill="url(#glowC)"/>
+  <rect width="1440" height="440" fill="url(#glowV)"/>
+  <rect width="1440" height="440" fill="url(#grid)"/>
+  <rect width="1440" height="440" fill="url(#vignette)"/>
+  <rect width="1440" height="1" fill="url(#topLine)"/>
+
+  <g opacity="0">
+    <animate attributeName="opacity" from="0" to="1" dur=".9s" begin=".1s" fill="freeze"/>
+    <animateTransform attributeName="transform" type="translate" from="0 12" to="0 0" dur=".9s" begin=".1s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines=".22 1 .36 1"/>
+
+    <g transform="translate(96 56)">
+      <rect width="278" height="27" rx="13.5" fill="#0B1322" fill-opacity=".7" stroke="#24344D"/>
+      <circle cx="16" cy="13.5" r="3.5" fill="#67E8F9">
+        <animate attributeName="opacity" values="1;.2;1" dur="2.4s" repeatCount="indefinite"/>
+      </circle>
+      <text x="29" y="17.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" letter-spacing="2.2" fill="#93A4BA">STUDENT RESEARCHER · BUPT</text>
+    </g>
+
+    <text x="94" y="156" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="64" font-weight="700" letter-spacing="1" fill="url(#nameGrad)">GUO YUNHAN</text>
+
+    <text x="97" y="192" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14.5" letter-spacing="2.6" fill="#67E8F9">VLA &amp; EMBODIED AI RESEARCHER</text>
+    <text x="478" y="192" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" letter-spacing="1.4" fill="#5B6B82">/ @implllly</text>
+
+    <text x="97" y="230" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17.5" fill="#93A4BA">I build generalist robot policies that turn pixels and language</text>
+    <text x="97" y="255" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17.5" fill="#93A4BA">into <tspan fill="#F1F5F9" font-weight="600">physical action</tspan> — and probe where they break.</text>
+
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" letter-spacing="1.5">
+      <rect x="96" y="284" width="155" height="26" rx="13" fill="#0B1322" fill-opacity=".55" stroke="#24344D"/>
+      <text x="109" y="301" fill="#67E8F9">VLA ARCHITECTURES</text>
+      <rect x="263" y="284" width="124" height="26" rx="13" fill="#0B1322" fill-opacity=".55" stroke="#24344D"/>
+      <text x="276" y="301" fill="#67E8F9">FLOW MATCHING</text>
+      <rect x="399" y="284" width="147" height="26" rx="13" fill="#0B1322" fill-opacity=".55" stroke="#24344D"/>
+      <text x="412" y="301" fill="#67E8F9">CROSS-EMBODIMENT</text>
+    </g>
+  </g>
+
+  <g opacity="0">
+    <animate attributeName="opacity" from="0" to="1" dur=".7s" begin=".45s" fill="freeze"/>
+    <animateTransform attributeName="transform" type="translate" from="0 10" to="0 0" dur=".7s" begin=".45s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines=".22 1 .36 1"/>
+
+    <rect x="852" y="72" width="492" height="300" rx="22" fill="#0A1120" fill-opacity=".72" stroke="#24344D"/>
+
+    <g clip-path="url(#panelClip)">
+      <rect x="852" y="0" width="492" height="60" fill="url(#scan)" opacity=".30">
+        <animateTransform attributeName="transform" type="translate" values="0 80;0 372;0 80" dur="11s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.5;1" keySplines=".45 0 .55 1;.45 0 .55 1"/>
+      </rect>
+
+      <circle cx="876" cy="96" r="3" fill="#67E8F9">
+        <animate attributeName="opacity" values="1;.25;1" dur="2s" repeatCount="indefinite"/>
+      </circle>
+      <text x="888" y="100" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" letter-spacing="2" fill="#93A4BA">END-TO-END POLICY</text>
+      <text x="1320" y="100" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" letter-spacing="1.6" fill="#5B6B82">implllly / vla</text>
+      <line x1="876" y1="114" x2="1320" y2="114" stroke="#24344D" stroke-opacity=".8"/>
+
+      <text x="876" y="137" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" letter-spacing="1.8" fill="#5B6B82">PERCEPTION</text>
+      <text x="1320" y="137" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" letter-spacing="1.8" fill="#5B6B82">ACTION</text>
+
+      <rect x="876" y="150" width="15" height="15" rx="3" fill="#A78BFA" opacity=".14"><animate attributeName="opacity" values=".14;.62;.14" dur="4.8s" begin="0.9s" repeatCount="indefinite"/></rect>
+      <rect x="897" y="150" width="15" height="15" rx="3" fill="#67E8F9" opacity=".14"><animate attributeName="opacity" values=".14;.62;.14" dur="4.8s" begin="1.06s" repeatCount="indefinite"/></rect>
+      <rect x="918" y="150" width="15" height="15" rx="3" fill="#67E8F9" opacity=".14"><animate attributeName="opacity" values=".14;.62;.14" dur="4.8s" begin="1.22s" repeatCount="indefinite"/></rect>
+      <rect x="939" y="150" width="15" height="15" rx="3" fill="#67E8F9" opacity=".14"><animate attributeName="opacity" values=".14;.62;.14" dur="4.8s" begin="1.38s" repeatCount="indefinite"/></rect>
+      <rect x="960" y="150" width="15" height="15" rx="3" fill="#67E8F9" opacity=".14"><animate attributeName="opacity" values=".14;.62;.14" dur="4.8s" begin="1.54s" repeatCount="indefinite"/></rect>
+      <rect x="876" y="171" width="15" height="15" rx="3" fill="#67E8F9" opacity=".14"><animate attributeName="opacity" values=".14;.62;.14" dur="4.8s" begin="1.06s" repeatCount="indefinite"/></rect>
+      <rect x="897" y="171" width="15" height="15" rx="3" fill="#67E8F9" opacity=".14"><animate attributeName="opacity" values=".14;.62;.14" dur="4.8s" begin="1.22s" repeatCount="indefinite"/></rect>
+      <rect x="918" y="171" width="15" height="15" rx="3" fill="#67E8F9" opacity=".14"><animate attributeName="opacity" values=".14;.62;.14" dur="4.8s" begin="1.38s" repeatCount="indefinite"/></rect>
+      <rect x="939" y="171" width="15" height="15" rx="3" fill="#67E8F9" opacity=".14"><animate attributeName="opacity" values=".14;.62;.14" dur="4.8s" begin="1.54s" repeatCount="indefinite"/></rect>
+      <rect x="960" y="171" width="15" height="15" rx="3" fill="#67E8F9" opacity=".14"><animate attributeName="opacity" values=".14;.62;.14" dur="4.8s" begin="1.7s" repeatCount="indefinite"/></rect>
+      <rect x="876" y="192" width="15" height="15" rx="3" fill="#67E8F9" opacity=".14"><animate attributeName="opacity" values=".14;.62;.14" dur="4.8s" begin="1.22s" repeatCount="indefinite"/></rect>
+      <rect x="897" y="192" width="15" height="15" rx="3" fill="#67E8F9" opacity=".14"><animate attributeName="opacity" values=".14;.62;.14" dur="4.8s" begin="1.38s" repeatCount="indefinite"/></rect>
+      <rect x="918" y="192" width="15" height="15" rx="3" fill="#67E8F9" opacity=".14"><animate attributeName="opacity" values=".14;.62;.14" dur="4.8s" begin="1.54s" repeatCount="indefinite"/></rect>
+      <rect x="939" y="192" width="15" height="15" rx="3" fill="#A78BFA" opacity=".14"><animate attributeName="opacity" values=".14;.62;.14" dur="4.8s" begin="1.7s" repeatCount="indefinite"/></rect>
+      <rect x="960" y="192" width="15" height="15" rx="3" fill="#67E8F9" opacity=".14"><animate attributeName="opacity" values=".14;.62;.14" dur="4.8s" begin="1.86s" repeatCount="indefinite"/></rect>
+      <rect x="876" y="213" width="15" height="15" rx="3" fill="#67E8F9" opacity=".14"><animate attributeName="opacity" values=".14;.62;.14" dur="4.8s" begin="1.38s" repeatCount="indefinite"/></rect>
+      <rect x="897" y="213" width="15" height="15" rx="3" fill="#A78BFA" opacity=".14"><animate attributeName="opacity" values=".14;.62;.14" dur="4.8s" begin="1.54s" repeatCount="indefinite"/></rect>
+      <rect x="918" y="213" width="15" height="15" rx="3" fill="#67E8F9" opacity=".14"><animate attributeName="opacity" values=".14;.62;.14" dur="4.8s" begin="1.7s" repeatCount="indefinite"/></rect>
+      <rect x="939" y="213" width="15" height="15" rx="3" fill="#67E8F9" opacity=".14"><animate attributeName="opacity" values=".14;.62;.14" dur="4.8s" begin="1.86s" repeatCount="indefinite"/></rect>
+      <rect x="960" y="213" width="15" height="15" rx="3" fill="#67E8F9" opacity=".14"><animate attributeName="opacity" values=".14;.62;.14" dur="4.8s" begin="2.02s" repeatCount="indefinite"/></rect>
+
+      <line x1="975" y1="190" x2="1017" y2="190" stroke="url(#connector)" stroke-width="1.4" stroke-dasharray="2 4">
+        <animate attributeName="stroke-dashoffset" from="0" to="-12" dur="1.1s" repeatCount="indefinite"/>
+      </line>
+
+      <circle cx="1050" cy="190" r="50" fill="#67E8F9" fill-opacity=".055"/>
+      <circle cx="1050" cy="190" r="45" stroke="#67E8F9" stroke-opacity=".24" stroke-dasharray="2 7">
+        <animateTransform attributeName="transform" type="rotate" from="0 1050 190" to="360 1050 190" dur="26s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="1050" cy="190" r="32" fill="#0E1728" fill-opacity=".92" stroke="#67E8F9" stroke-opacity=".6" stroke-width="1.2"/>
+      <text x="1050" y="196" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="700" letter-spacing="1.5" fill="#F1F5F9">VLM</text>
+      <text x="1050" y="242" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="7.5" letter-spacing="1.6" fill="#5B6B82">POLICY HEAD</text>
+
+      <text x="876" y="247" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" letter-spacing="1.8" fill="#5B6B82">INSTRUCTION</text>
+      <rect x="876" y="257" width="186" height="25" rx="6" fill="#0B1322" fill-opacity=".8" stroke="#24344D"/>
+      <text x="888" y="273.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" letter-spacing=".2" fill="#93A4BA">"put the cube in the bowl"</text>
+
+      <path d="M978 190C1000 190 1004 184 1014 176C1036 156 1050 120 1096 118C1140 116 1182 126 1240 130" stroke="#67E8F9" stroke-opacity=".38" stroke-width="1.3" stroke-dasharray="4 6"/>
+      <circle r="4" fill="#67E8F9" filter="url(#dotGlow)">
+        <animateMotion dur="5.5s" repeatCount="indefinite" rotate="auto">
+          <mpath xlink:href="#flow"/>
+        </animateMotion>
+      </circle>
+      <path id="flow" d="M978 190C1000 190 1004 184 1014 176C1036 156 1050 120 1096 118C1140 116 1182 126 1240 130" fill="none"/>
+
+      <rect x="1196" y="312" width="84" height="10" rx="5" fill="#24344D"/>
+      <rect x="1230" y="286" width="16" height="27" rx="3" fill="#24344D"/>
+      <path d="M1238 292L1180 232" stroke="url(#armGrad)" stroke-width="10" stroke-linecap="round"/>
+      <path d="M1180 232L1246 176" stroke="url(#armGrad)" stroke-width="10" stroke-linecap="round"/>
+      <circle cx="1238" cy="292" r="6.5" fill="#0E1728" stroke="#67E8F9" stroke-opacity=".55" stroke-width="1.5"/>
+      <circle cx="1180" cy="232" r="7.5" fill="#0E1728" stroke="#67E8F9" stroke-opacity=".7" stroke-width="1.5"/>
+      <circle cx="1246" cy="176" r="6" fill="#0E1728" stroke="#A78BFA" stroke-opacity=".8" stroke-width="1.5"/>
+      <path d="M1246 176L1240 158" stroke="#67E8F9" stroke-width="7" stroke-linecap="round"/>
+      <path d="M1230 156H1250" stroke="#67E8F9" stroke-width="4" stroke-linecap="round"/>
+      <path d="M1232 154V137M1248 154V137" stroke="#A78BFA" stroke-width="3.6" stroke-linecap="round"/>
+      <path d="M1232 137L1236 133M1248 137L1244 133" stroke="#A78BFA" stroke-width="3.6" stroke-linecap="round"/>
+
+      <text x="876" y="316" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" letter-spacing="1.8" fill="#5B6B82">ACTION CHUNK</text>
+      <line x1="876" y1="352" x2="992" y2="352" stroke="#24344D" stroke-opacity=".55"/>
+      <g stroke-width="2.8" stroke-linecap="round">
+        <line x1="878" x2="878" y1="342" y2="350" stroke="#67E8F9" stroke-opacity=".55"><animate attributeName="y1" values="342;332;338;328;342" dur="3.8s" begin=".2s" repeatCount="indefinite"/></line>
+        <line x1="888" x2="888" y1="338" y2="350" stroke="#A78BFA" stroke-opacity=".6"><animate attributeName="y1" values="338;328;342;334;338" dur="4.4s" begin=".5s" repeatCount="indefinite"/></line>
+        <line x1="898" x2="898" y1="344" y2="350" stroke="#67E8F9" stroke-opacity=".5"><animate attributeName="y1" values="344;336;330;342;344" dur="3.4s" begin=".1s" repeatCount="indefinite"/></line>
+        <line x1="908" x2="908" y1="334" y2="350" stroke="#67E8F9" stroke-opacity=".7"><animate attributeName="y1" values="334;326;340;330;334" dur="4.8s" begin=".7s" repeatCount="indefinite"/></line>
+        <line x1="918" x2="918" y1="340" y2="350" stroke="#A78BFA" stroke-opacity=".55"><animate attributeName="y1" values="340;330;336;326;340" dur="3.9s" begin=".3s" repeatCount="indefinite"/></line>
+        <line x1="928" x2="928" y1="336" y2="350" stroke="#67E8F9" stroke-opacity=".65"><animate attributeName="y1" values="336;344;328;338;336" dur="4.2s" begin=".9s" repeatCount="indefinite"/></line>
+        <line x1="938" x2="938" y1="342" y2="350" stroke="#67E8F9" stroke-opacity=".5"><animate attributeName="y1" values="342;334;340;330;342" dur="3.6s" begin=".4s" repeatCount="indefinite"/></line>
+        <line x1="948" x2="948" y1="332" y2="350" stroke="#A78BFA" stroke-opacity=".7"><animate attributeName="y1" values="332;338;324;336;332" dur="4.6s" begin=".8s" repeatCount="indefinite"/></line>
+        <line x1="958" x2="958" y1="338" y2="350" stroke="#67E8F9" stroke-opacity=".6"><animate attributeName="y1" values="338;328;342;332;338" dur="3.5s" begin=".25s" repeatCount="indefinite"/></line>
+        <line x1="968" x2="968" y1="344" y2="350" stroke="#A78BFA" stroke-opacity=".5"><animate attributeName="y1" values="344;334;338;330;344" dur="4.1s" begin=".6s" repeatCount="indefinite"/></line>
+        <line x1="978" x2="978" y1="336" y2="350" stroke="#67E8F9" stroke-opacity=".65"><animate attributeName="y1" values="336;330;340;326;336" dur="4.9s" begin=".15s" repeatCount="indefinite"/></line>
+        <line x1="988" x2="988" y1="340" y2="350" stroke="#67E8F9" stroke-opacity=".55"><animate attributeName="y1" values="340;332;336;344;340" dur="3.7s" begin=".75s" repeatCount="indefinite"/></line>
+      </g>
+    </g>
+  </g>
+
+  <g opacity="0">
+    <animate attributeName="opacity" from="0" to="1" dur=".8s" begin=".9s" fill="freeze"/>
+    <line x1="96" y1="400" x2="1344" y2="400" stroke="#24344D" stroke-opacity=".9"/>
+    <text x="96" y="424" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" letter-spacing="2" fill="#5B6B82">BUPT · BEIJING, CN</text>
+    <text x="1344" y="424" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" letter-spacing="2" fill="#5B6B82">39.9°N 116.3°E — SCROLL ↓</text>
+  </g>
+  <rect x=".5" y=".5" width="1439" height="439" rx="22" fill="none" stroke="#24344D" stroke-opacity=".55"/>
+  </g>
+</svg>
