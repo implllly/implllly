@@ -1,73 +1,78 @@
-<!-- 顶部动态渐变波浪横幅 -->
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E293B,100:0EA5E9&height=210&section=header&text=YOUR_NAME&fontSize=46&fontColor=F8FAFC&animation=fadeIn&fontAlignY=38&desc=VLA%20%26%20Embodied%20AI%20Researcher%20%40%20BUPT&descAlignY=62&descColor=38BDF8" />
-</div>
-
-<!-- 动态打字机标语 -->
-<div align="center">
-  <a href="https://github.com/YOUR_USERNAME">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=780&lines=Student+%40+Beijing+University+of+Posts+and+Telecommunications+(BUPT);Researching+Vision-Language-Action+(VLA)+Models+%26+Robot+Learning;Bridging+Multimodal+Foundation+Models+with+Physical+Actions;Exploring+Flow+Matching%2C+Action+Tokenization+%26+Real-World+Rollouts" alt="Typing SVG" />
-  </a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
+    <img src="./assets/hero-dark.svg" alt="Guo Yunhan — VLA and Embodied AI researcher at BUPT" width="100%">
+  </picture>
 </div>
 
 <br/>
 
-<!-- 极客终端风格个人简介 -->
-```yaml
-name: "YOUR_NAME"
-affiliation: "Beijing University of Posts and Telecommunications (BUPT)"
-field: "Embodied AI — Vision-Language-Action (VLA) Models"
-research_interests:
-  - "End-to-End VLA Architectures & Action Chunking"
-  - "Diffusion / Flow-Matching Policies & Action Tokenization"
-  - "VLM Post-Training & Cross-Embodiment Generalization"
-  - "Simulation Benchmarks (LIBERO / SimplerEnv) & Real-Robot Deployment"
-mission: "Scaling generalist robot policies from pixels and language to physical actions."
-current_status: "Fine-tuning VLA checkpoints, evaluating rollouts & reading papers 🤖☕"
-```
+### 01 — WHOAMI
 
----
+I'm **Guo Yunhan** ([@implllly](https://github.com/implllly)), a student researcher at
+[**BUPT**](https://www.bupt.edu.cn/) working on **Vision-Language-Action** models.
+I care about the moment a multimodal model stops describing the world and starts
+changing it: action tokenization, flow-matching policies, and the unglamorous gap
+between a clean benchmark number and a robot that actually works.
 
-### 🛠️ VLA & Engineering Stack
+> **NOW** — fine-tuning VLA checkpoints · evaluating rollouts · reading about cross-embodiment transfer.
 
-<div align="center">
+### 02 — RESEARCH
 
-**VLA Training, Simulation & Robotics**
+| # | Thread | The question I keep asking |
+| :--- | :--- | :--- |
+| `01` | **Action representation** | How much of a trajectory survives chunking, tokenization, or flow matching without losing contact-rich detail? |
+| `02` | **Generalization** | Which VLM priors actually transfer to a new embodiment — and which quietly overfit? |
+| `03` | **The real-world loop** | When a policy leaves LIBERO, what breaks first: perception, latency, or the data pipeline? |
 
-![PyTorch](https://img.shields.io/badge/PyTorch-0F172A?style=for-the-badge&logo=pytorch&logoColor=EE4C2C)
-![Hugging Face](https://img.shields.io/badge/Hugging_Face-0F172A?style=for-the-badge&logo=huggingface&logoColor=FFD21E)
-![CUDA](https://img.shields.io/badge/CUDA-0F172A?style=for-the-badge&logo=nvidia&logoColor=76B900)
-![Weights & Biases](https://img.shields.io/badge/W%26B-0F172A?style=for-the-badge&logo=weightsandbiases&logoColor=FFBE00)
-![ROS 2](https://img.shields.io/badge/ROS_2-0F172A?style=for-the-badge&logo=ros&logoColor=38BDF8)
-![MuJoCo](https://img.shields.io/badge/MuJoCo-0F172A?style=for-the-badge&logo=deepmind&logoColor=A78BFA)
-![NVIDIA Isaac](https://img.shields.io/badge/Isaac_Sim-0F172A?style=for-the-badge&logo=nvidia&logoColor=76B900)
+### 03 — STACK
 
-**Core Development & Academic Tools**
+**Policy & training**
 
-![Python](https://img.shields.io/badge/Python-1E293B?style=for-the-badge&logo=python&logoColor=3776AB)
-![C++](https://img.shields.io/badge/C++-1E293B?style=for-the-badge&logo=cplusplus&logoColor=00599C)
-![Linux](https://img.shields.io/badge/Linux-1E293B?style=for-the-badge&logo=linux&logoColor=FCC624)
-![Docker](https://img.shields.io/badge/Docker-1E293B?style=for-the-badge&logo=docker&logoColor=2496ED)
-![Git](https://img.shields.io/badge/Git-1E293B?style=for-the-badge&logo=git&logoColor=F05032)
-![LaTeX](https://img.shields.io/badge/LaTeX-1E293B?style=for-the-badge&logo=latex&logoColor=008080)
+![Python](https://img.shields.io/badge/Python-0B1220?style=for-the-badge&logo=python&logoColor=3776AB)
+![PyTorch](https://img.shields.io/badge/PyTorch-0B1220?style=for-the-badge&logo=pytorch&logoColor=EE4C2C)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-0B1220?style=for-the-badge&logo=huggingface&logoColor=FFD21E)
+![CUDA](https://img.shields.io/badge/CUDA-0B1220?style=for-the-badge&logo=nvidia&logoColor=76B900)
+![Weights & Biases](https://img.shields.io/badge/W%26B-0B1220?style=for-the-badge&logo=weightsandbiases&logoColor=FFBE00)
 
-</div>
+**Simulation & robotics**
 
----
+![MuJoCo](https://img.shields.io/badge/MuJoCo-0B1220?style=for-the-badge&logo=deepmind&logoColor=A78BFA)
+![Isaac Sim](https://img.shields.io/badge/Isaac_Sim-0B1220?style=for-the-badge&logo=nvidia&logoColor=76B900)
+![ROS 2](https://img.shields.io/badge/ROS_2-0B1220?style=for-the-badge&logo=ros&logoColor=38BDF8)
+![Linux](https://img.shields.io/badge/Linux-0B1220?style=for-the-badge&logo=linux&logoColor=FCC624)
 
-### 🔬 Research Focus
+**Build & write**
 
-| 🧠 Direction | 💡 Key Topics |
+![C++](https://img.shields.io/badge/C%2B%2B-0B1220?style=for-the-badge&logo=cplusplus&logoColor=00599C)
+![Docker](https://img.shields.io/badge/Docker-0B1220?style=for-the-badge&logo=docker&logoColor=2496ED)
+![Git](https://img.shields.io/badge/Git-0B1220?style=for-the-badge&logo=git&logoColor=F05032)
+![LaTeX](https://img.shields.io/badge/LaTeX-0B1220?style=for-the-badge&logo=latex&logoColor=008080)
+
+### 04 — OPEN SOURCE
+
+Repositories I'm reading, reproducing, and extending.
+
+| Project | What it is |
 | :--- | :--- |
-| **VLA Architecture & Action Head** | 视觉-语言-动作端到端建模、Action Chunking、离散动作编码（Action Tokenization）与 Diffusion / Flow Matching 连续动作生成 |
-| **Generalization & Post-Training** | 多模态基础模型（VLM）向具身动作的迁移、跨本体泛化（Cross-Embodiment）以及基于 RL 的后训练对齐 |
-| **Benchmarks & Real-World Control** | 仿真评测（LIBERO / SimplerEnv / CALVIN）、遥操作数据管线，以及高频率、低延迟真机推理部署 |
+| **[RLinf](https://github.com/implllly/RLinf)** <sub>upstream</sub> | Reinforcement-learning infrastructure for embodied and agentic AI — the post-training layer I want to understand end to end. |
+| **[RoboTwin 2.0](https://github.com/implllly/RoboTwin)** <sub>upstream</sub> | A bimanual manipulation benchmark, and a useful stress test for policy robustness. |
+| **[xNav-data-preprocess](https://github.com/implllly/xNav-data-preprocess)** | Turning vision-and-language navigation data into LeRobot-ready episodes. |
+| **[vault-agent](https://github.com/implllly/vault-agent)** | TypeScript experiments in agent tooling. |
+| **[text-to-sql](https://github.com/implllly/text-to-sql)** | Text-to-SQL experiments in Jupyter notebooks. |
 
----
+### 05 — OPEN QUESTIONS
 
-### 📌 Featured Projects / Publications
+1. **Is action tokenization a compression problem or a representation problem?**
+2. **How much of a VLM's physical prior survives a new body?**
+3. **What breaks first outside the benchmark: latency, distribution shift, or the data pipeline?**
 
-> 后续有论文、VLA 复现代码或真机操作 Demo 时，可以直接替换下方条目：
+Always up for a conversation about VLA, robot learning, or hard systems work.
+→ [github.com/implllly](https://github.com/implllly)
 
-- 🦾 **[VLA Project / Repo 1](https://github.com/YOUR_USERNAME/repo-1)** — *简述你的 VLA 改进工作、动作头设计或仿真基准复现（可附 Demo GIF / Project Page）*
-- 📄 **[Paper / Toolkit 2](https://github.com/YOUR_USERNAME/repo-2)** — *会议/期刊论文、数据处理脚本或开源工具简介
+<br/>
+
+<p align="center"><em>Perception proposes. Language conditions. Action decides.</em></p>
+
+<p align="center"><sub>BUILT WITH CUDA, COFFEE &amp; CURIOSITY · EOF 2026</sub></p>
